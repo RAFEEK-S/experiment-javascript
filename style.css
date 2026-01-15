@@ -1,0 +1,14 @@
+.first {
+  display: none;
+}
+.first.active {
+  display: block;
+}
+
+.second {
+  display: none;
+}
+
+.second.show {
+  display: block;
+}
